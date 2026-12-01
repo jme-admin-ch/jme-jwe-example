@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.41.0] - 2026-12-01
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 41.44.0 → 41.45.0 (minor)
+- **com.nimbusds:nimbus-jose-jwt**: 10.10 → 10.11 (minor)
+- **eslint-config-prettier**: 10.1.8 → 10.1.9 (patch)
+- **eslint**: 10.15.0 → 10.16.0 (minor)
+
 ## [13.40.2] - 2026-11-30
 
 ### Dependencies
