@@ -21,6 +21,11 @@
             <version>${jme-spring-boot-integration-test.version}</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>json-path-gpath</artifactId>
+            <scope>test</scope>
+        </dependency>
         <!-- Client-side JWE encryption/decryption in the integration tests -->
         <dependency>
             <groupId>com.nimbusds</groupId>
