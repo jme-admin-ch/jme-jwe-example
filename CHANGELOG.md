@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.1.0] - 2026-12-05
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.0.0 → 42.2.0 (minor)
+- **com.microsoft.playwright:playwright**: 1.65.1 → 1.65.2 (patch)
+- **@angular/router**: 22.3.0 → 22.3.2 (patch)
+- **@angular/platform-browser-dynamic**: 22.3.0 → 22.3.2 (patch)
+- **@angular/platform-browser**: 22.3.0 → 22.3.2 (patch)
+- **@angular/forms**: 22.3.0 → 22.3.2 (patch)
+- **@angular/core**: 22.3.0 → 22.3.2 (patch)
+- **@angular/compiler-cli**: 22.3.0 → 22.3.2 (patch)
+- **@angular/compiler**: 22.3.0 → 22.3.2 (patch)
+- **@angular/common**: 22.3.0 → 22.3.2 (patch)
+
 ## [15.0.0] - 2026-12-04
 
 ### Dependencies

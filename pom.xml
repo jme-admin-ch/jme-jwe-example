@@ -25,7 +25,7 @@
     </licenses>
 
     <artifactId>jme-jwe-example</artifactId>
-    <version>15.0.0-SNAPSHOT</version>
+    <version>15.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <description>
         Sample project demonstrating transparent JWE end-to-end encryption between an Angular
@@ -35,7 +35,7 @@
     <parent>
         <groupId>ch.admin.bit.jeap</groupId>
         <artifactId>jeap-spring-boot-parent</artifactId>
-        <version>42.0.0</version>
+        <version>42.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -49,7 +49,7 @@
         <jeap-oauth-mock-server.version>12.0.0</jeap-oauth-mock-server.version>
         <jme-spring-boot-integration-test.version>10.0.0</jme-spring-boot-integration-test.version>
         <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
-        <playwright.version>1.65.1</playwright.version>
+        <playwright.version>1.65.2</playwright.version>
         <maven.javadoc.skip>false</maven.javadoc.skip>
     </properties>
 
