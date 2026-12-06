@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.2.0] - 2026-12-06
+
+### Dependencies
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 10.0.0 → 10.1.0 (minor)
+- **@jeap/jeap-jwe-client**: 1.3.16 → 1.3.17 (patch)
+- **@angular/material**: 22.3.0 → 22.3.2 (patch)
+- **@angular/cdk**: 22.3.0 → 22.3.2 (patch)
+
 ## [15.1.0] - 2026-12-05
 
 ### Dependencies
