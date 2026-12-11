@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.8.0] - 2026-12-11
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.6.0 → 42.6.1 (patch)
+- **typescript-eslint**: 8.74.0 → 8.75.0 (minor)
+- **@oblique/toolchain**: 16.0.5 → 16.1.0 (minor)
+- **@oblique/oblique**: 16.0.5 → 16.1.0 (minor)
+
 ## [15.7.0] - 2026-12-10
 
 ### Dependencies
