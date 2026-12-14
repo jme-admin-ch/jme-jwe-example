@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [17.0.0] - 2026-12-14
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 12.3.0 → 12.4.0 (minor)
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 11.1.0 → 12.0.0 (major)
+- **com.nimbusds:nimbus-jose-jwt**: 10.11 → 10.11.1 (patch)
+- **@angular/material**: 22.3.2 → 22.3.3 (patch)
+- **@angular/cdk**: 22.3.2 → 22.3.3 (patch)
+
 ## [16.1.0] - 2026-12-13
 
 ### Dependencies
