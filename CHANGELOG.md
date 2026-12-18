@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [18.1.0] - 2026-12-18
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 43.1.0 → 43.3.0 (minor)
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 12.1.0 → 12.1.1 (patch)
+- **typescript-eslint**: 8.75.0 → 8.76.0 (minor)
+- **prettier**: 3.10.2 → 3.10.3 (patch)
+
 ## [18.0.0] - 2026-12-17
 
 ### Dependencies
