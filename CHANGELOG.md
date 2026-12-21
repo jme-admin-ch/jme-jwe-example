@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [18.4.0] - 2026-12-21
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 13.3.0 → 13.4.0 (minor)
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 12.2.0 → 12.3.0 (minor)
+- **@ngx-translate/core**: 18.1.0 → 18.2.0 (minor)
+- **@angular/router**: 22.3.3 → 22.3.4 (patch)
+- **@angular/platform-browser-dynamic**: 22.3.3 → 22.3.4 (patch)
+- **@angular/platform-browser**: 22.3.3 → 22.3.4 (patch)
+- **@angular/forms**: 22.3.3 → 22.3.4 (patch)
+- **@angular/core**: 22.3.3 → 22.3.4 (patch)
+- **@angular/compiler-cli**: 22.3.3 → 22.3.4 (patch)
+- **@angular/compiler**: 22.3.3 → 22.3.4 (patch)
+- **@angular/common**: 22.3.3 → 22.3.4 (patch)
+
 ## [18.3.0] - 2026-12-20
 
 ### Dependencies
