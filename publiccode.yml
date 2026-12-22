@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.5.0
 name: jme-jwe-example
 applicationSuite: JME
-softwareVersion: 18.4.0
-releaseDate: 2026-12-21
+softwareVersion: 19.0.0
+releaseDate: 2026-12-22
 url: "https://github.com/jme-admin-ch/jme-jwe-example.git"
 landingURL: "https://github.com/jme-admin-ch/jme"
 platforms:
