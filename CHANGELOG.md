@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [20.3.0] - 2026-12-30
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 44.2.0 → 44.5.0 (minor)
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 14.1.0 → 14.2.0 (minor)
+- **angular-eslint**: 22.8.0 → 22.9.0 (minor)
+- **ajv**: 8.20.0 → 8.21.0 (minor)
+- **@angular/material**: 22.3.4 → 22.3.5 (patch)
+- **@angular/cdk**: 22.3.4 → 22.3.5 (patch)
+
 ## [20.2.0] - 2026-12-25
 
 ### Dependencies
